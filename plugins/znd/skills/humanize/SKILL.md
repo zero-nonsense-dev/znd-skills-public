@@ -51,8 +51,8 @@ The single most recognizable AI construction. "It's not just a product, it's a p
 ### 3. Rule of three
 AI defaults to triplets: three adjectives, three clauses, three bullet items, every time. The rhythm becomes hypnotic and the third item is usually filler. Vary list lengths. Use two when two is true. Use one strong word instead of three weak ones.
 
-> **Before:** McCain is innovative, agile, and forward-thinking in its approach.
-> **After:** McCain moves faster than its competitors on new formats.
+> **Before:** The company is innovative, agile, and forward-thinking in its approach.
+> **After:** The company moves faster than its competitors on new formats.
 
 ### 4. Em-dash overuse
 AI scatters em dashes for punchy emphasis where a comma, period, or parentheses would serve. The tell is not the em dash itself: it is the *frequency*. If a paragraph has more than one, most should become commas or full stops. Also: AI tends to skip en dashes for ranges; use 1990-2000 and 3-2, not hyphens.
