@@ -32,7 +32,7 @@ from concurrent.futures import ThreadPoolExecutor
 COUNCIL_MODELS = [
     "openai/gpt-6-astra",
     "google/gemini-3.1-pro-preview",
-    "anthropic/claude-opus-5.5",
+    "anthropic/claude-opus-5.6",
     "x-ai/grok-4.3",
 ]
 

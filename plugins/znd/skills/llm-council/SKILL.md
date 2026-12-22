@@ -154,7 +154,7 @@ at the top of the script:
 |---|---|
 | GPT | `openai/gpt-6-astra` |
 | Gemini | `google/gemini-3.1-pro-preview` |
-| Claude | `anthropic/claude-opus-5.5` |
+| Claude | `anthropic/claude-opus-5.6` |
 | Grok | `x-ai/grok-4.3` |
 
 Then:

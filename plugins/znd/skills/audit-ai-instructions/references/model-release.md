@@ -25,10 +25,12 @@ vendor's own list is guesswork.
 
 1. Extract from the guides every named instruction to remove or retest. Output: a list, each
    item with its guide citation.
-2. Run the vendor's own audit where it exists (Anthropic: `/claude-api prompt-audit` in Claude
-   Code over the skills folder). From Cowork, hand the human the command; do not simulate it.
-3. Sweep every SKILL.md and reference file in scope for those instructions plus the standing
-   crutch list below. Output: one finding per hit, `file:line | pattern | guide citation |
+2. Run the vendor's own audit where it exists (Anthropic: `/doctor prompt-audit` in Claude Code,
+   once per repo, then `/doctor prompt-audit <path to the skills folder>`; it runs through the
+   bundled `/claude-api` skill, so that skill must be on). It reports and changes nothing until
+   asked. From Cowork, hand the human the command; do not simulate it.
+3. Sweep every SKILL.md, reference file, AGENTS.md, CLAUDE.md, command, subagent, hook text and
+   saved memory in scope for those instructions plus the standing crutch list below. Output: one finding per hit, `file:line | pattern | guide citation |
    proposed change`.
 
 Done when every file in scope is listed with a finding count, zero included.
@@ -51,8 +53,11 @@ reason.
 Instructions that compensated for older models: "verify twice" or "double-check" rituals,
 separate verification steps, ALWAYS or NEVER in capitals for judgment calls, numbered recipes
 for judgment work, "think step by step" or "think carefully", instructions to write reasoning
-into the reply (Opus 5.5 can refuse these as `reasoning_extraction`), long skill descriptions
-that fire on a whole domain, instructions to read many docs before every edit.
+into the reply (current models can refuse these as `reasoning_extraction`), long skill descriptions
+that fire on a whole domain, instructions to read many docs before every edit,
+ask-first or stop rules for small reversible work, dated lessons an agent wrote for itself, stacked
+brevity rules, "always use subagents" mandates, review filters such as "only high severity", stale
+model ids, time estimates that do not say who does the work.
 
 Keep what no model can infer: paths, folder maps, house conventions, gates, voice rules,
 security boundaries. A hard guardrail stays even if the new model seems not to need it.
