@@ -26,7 +26,7 @@ These are not house taste. 2025 to 2026 research on AI-generated text backs each
 
 **2. Generation guidelines.** When writing anything from scratch, apply this catalog as you go so the first draft is already human. Other text skills (a writing-style, document-writing or brand-voice skill) can reference this skill for the same purpose. This skill governs *texture and voice*; it does not override `writing-style` or brand-voice skills (structure, terminology, disclosure rules). When they conflict, those win: humanizing should make brand-correct text sound more human, never push it off-brand.
 
-**3. Conversational replies.** The same catalog applies to ordinary Cowork and Claude Code chat replies, not only to files that get shipped to a customer. A status update, a progress report, or an explanation in the middle of a long session is exactly the kind of text that drifts back toward default AI register: uniform paragraphs, a summary nobody asked for, three bullet points where one sentence would do. Apply the quick checklist below before sending any reply longer than a couple of sentences, the same way you would before shipping a document.
+**3. Conversational replies.** The same catalog applies to ordinary Cowork and Claude Code chat replies, not only to files that get shipped to a customer. A status update, a progress report, or an explanation in the middle of a long session is exactly the kind of text that drifts back toward default AI register: uniform paragraphs, a summary nobody asked for, three bullet points where one sentence would do. Apply the quick checklist below before sending any reply longer than a couple of sentences, the same way you would before shipping a document. If the user has their own reply contract or reply rules, those win and this checklist is skipped.
 
 ---
 
@@ -134,7 +134,7 @@ Removing tells leaves a vacuum; fill it with actual voice:
 
 Humanizing is surgical, not scorched-earth. Don't create a new, equally detectable "anti-AI" style.
 
-- **Don't strip legitimate em dashes.** If one genuinely aids the sentence, keep it. The target is overuse, not the punctuation mark.
+- **Don't strip legitimate em dashes.** If one genuinely aids the sentence, keep it. The target is overuse, not the punctuation mark. A user or house rule that bans em dashes wins: then remove every one.
 - **Don't mangle technical precision** to sound casual. In analytical or client work, accuracy beats folksiness. A precise term is not a "tell" just because it's formal.
 - **Don't ban words outright.** "Crucial," "leverage," and the rest are fine in moderation and sometimes exactly right. Judge by density and fit, not by presence.
 - **Don't inject fake personality**, slang, forced jokes, or contractions that don't match the context, into formal deliverables. Natural does not mean chatty.
