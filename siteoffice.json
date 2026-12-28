@@ -1,12 +1,23 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "type": "project",
   "name": "znd-skills-public",
+  "state": "active",
   "parent": "ZeroNonsense.dev",
   "children": [],
   "language": "en",
-  "approver": "",
+  "approver": "Wilco",
   "instructionFile": "AGENTS.md",
-  "setup": "structure-only",
-  "migratedOn": "2026-09-08"
+  "setup": "filled",
+  "migratedOn": "2026-09-08",
+  "display_name": "Skills, public",
+  "settings": {
+    "planningHorizonWeeks": 2,
+    "languages": [
+      "en"
+    ],
+    "timeRegistration": false
+  },
+  "labels": {},
+  "profiles": {}
 }
